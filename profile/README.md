@@ -30,7 +30,7 @@ Robotics isn't just writing C++ or Python, so you'll find a mix of deliverables 
 
 ## How I Track Progress
 
-I use a public **GitHub Project Board** (following the Alastair Method) to keep myself honest and focused. I limit myself to **max 2 active milestones** at a time, and nothing gets marked as **Demonstrated** until the code, CAD, or summary notes are tested and pushed here.
+I use a public **GitHub Project Board** to keep myself honest and focused. I limit myself to **max 2 active milestones** at a time, and nothing gets marked as **Demonstrated** until the code, CAD, or summary notes are tested and pushed here.
 
 [Check out the live Robotics Engineering Roadmap Board](https://github.com/orgs/robotics-roadmap/projects/1)
 
